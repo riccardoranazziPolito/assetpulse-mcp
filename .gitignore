@@ -1,0 +1,27 @@
+# Java / Maven
+**/target/
+*.jar
+*.war
+*.log
+
+# Python / Virtualenv / Pytest
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/venv/
+**/*.egg-info/
+*.pyc
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# OS & IDEs
+.DS_Store
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
