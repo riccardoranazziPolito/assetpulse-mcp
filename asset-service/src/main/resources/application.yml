@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: asset-service
+  jackson:
+    generator:
+      write-bigdecimal-as-plain: true
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:postgresql://localhost:5432/assetpulse}
+    username: ${SPRING_DATASOURCE_USERNAME:assetpulse}
+    password: ${SPRING_DATASOURCE_PASSWORD:assetpulse}
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: ${SERVER_PORT:8080}
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+
+app:
+  coingecko:
+    base-url: ${COINGECKO_BASE_URL:https://api.coingecko.com/api/v3}
+    timeout-ms: ${COINGECKO_TIMEOUT_MS:3000}

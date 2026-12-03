@@ -1,0 +1,18 @@
+spring:
+  jackson:
+    generator:
+      write-bigdecimal-as-plain: true
+  datasource:
+    url: jdbc:h2:mem:assetpulse_test;MODE=PostgreSQL;DB_CLOSE_DELAY=-1;DATABASE_TO_LOWER=TRUE
+    username: sa
+    password: ""
+    driver-class-name: org.h2.Driver
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: create-drop
+
+app:
+  coingecko:
+    base-url: https://api.coingecko.com/api/v3
+    timeout-ms: 1000
